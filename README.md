@@ -1,0 +1,221 @@
+
+<!--
+Hi! I'm Janindu Reshmika
+GitHub Profile README
+-->
+
+<h1 align="center">👋 Hey there, I'm Janindu Reshmika!</h1>
+
+<h3 align="center">
+  💻 Undergraduate | 🚀 Software Developer | 🤖 AI & Data Science Enthusiast
+</h3>
+
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Passionate+Software+Developer;AI+%26+Machine+Learning+Enthusiast;Data+Science+Explorer;Always+Learning+New+Technologies!" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+## 🎭 About Me
+
+```javascript
+const developer = {
+    name: "Janindu Reshmika",
+    location: "Sri Lanka 🇱🇰",
+    education: "Wayamba University of Sri Lanka",
+    role: "Undergraduate & Software Developer",
+
+    interests: [
+        "Software Development",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Data Science"
+    ],
+
+    currentlyLearning: [
+        "Machine Learning",
+        "Data Analytics",
+        "Full Stack Development"
+    ],
+
+    askMeAbout: [
+        "Java",
+        "Python",
+        "React",
+        "Web Development",
+        "Data Science"
+    ],
+
+    funFact: "Every error is another opportunity to learn! 🚀"
+};
+```
+
+- 🔭 Currently exploring Software Development and AI-based solutions.
+- 🌱 Learning Machine Learning, Data Science, and modern technologies.
+- 💡 Interested in solving real-world problems through technology.
+- 👯 Open to collaborating on innovative projects.
+- 📚 Always learning and improving my technical skills.
+- ⚡ Believe in continuous learning and teamwork.
+
+---
+
+## 🛠️ Tech Arsenal
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
+</p>
+
+### 🌐 Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,bootstrap" />
+</p>
+
+### 🗄️ Database Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase" />
+</p>
+
+### 🤖 AI & Data Science
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" />
+</p>
+
+### 🔧 Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,postman,linux" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🌟 Project Showcase
+
+> Check out my repositories to explore my latest projects and experiments.
+
+- 💻 Software Development Projects
+- 🤖 AI & Machine Learning Applications
+- 📊 Data Science & Analytics Projects
+- 🌐 Web Development Applications
+
+<p>
+  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20My%20Projects-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
+## 🌟 Leadership & Activities
+
+- IEEE Student Branch Chair – Wayamba University of Sri Lanka.
+- IAS University Ambassador – IEEE Industry Applications Society.
+- Junior Editor – ACISS.
+- Editor – Zest Society.
+- Editor & Photographer – WAYASCOPE.
+- TechX Sri Lanka Organizing Committee – Program Team.
+- Project Chair – SLI Career Compass 2025.
+
+---
+
+## 🎓 Achievements & Certifications
+
+- Python for Beginners – University of Moratuwa Open Learning.
+- Web Design for Beginners – University of Moratuwa Open Learning.
+- IEEE & University-level technical and leadership activities.
+- Participation in various technology and innovation initiatives.
+
+---
+
+## 🎨 Beyond Coding
+
+```javascript
+const myLife = {
+    hobbies: [
+        "📸 Photography",
+        "🎨 Graphic Designing",
+        "💻 Exploring New Technologies",
+        "🤝 Volunteering"
+    ],
+
+    mindset: "Learn, Build, Improve, Repeat 🚀"
+};
+
+while (true) {
+    learn();
+    build();
+    innovate();
+    repeat();
+}
+```
+
+---
+
+## 📞 Let's Connect!
+
+I'm always excited to connect with developers, researchers, and technology enthusiasts!
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+<p align="center">
+  📧 Email: YOUR_EMAIL
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blue&style=flat" />
+</p>
+
+<h3 align="center">
+  ⭐ Thanks for visiting my profile! Have a great day! 🚀
+</h3>
+
+<p align="center">
+  <i>"Great things are built one line of code at a time."</i>
+</p>
