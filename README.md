@@ -6,20 +6,22 @@ GitHub Profile README
 
 <h1 align="center">👋 Hey there, I'm Janindu Reshmika!</h1>
 
-<h3 align="center">
-  💻 Undergraduate | 🚀 Passionate Full Stack Developer | 🤖 AI & ML Enthusiast
-</h3>
 
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Passionate+Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Data+Science+Explorer;Always+Learning+New+Technologies!" />
-  </a>
-</p>
+<div align="center">
+  
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Problem+Solver;Data+Science+Explorer;AI+and+ML+Enthusiast)
 
+</div>
+
+<div align="center">
+
+### 💻 Final Year Undergraduate | 🚀 Passionate Full Stack Developer | 🤖 AI & ML Enthusiast
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/yourhandle)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/yourhandle)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/yourphonenumber)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/yourprofile)
 
 </div>
 ---
