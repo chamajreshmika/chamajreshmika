@@ -24,7 +24,7 @@ GitHub Profile README
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1FLVxmbF3k/)
 
 </div>
----
+
 
 ## 🎭 About Me
 
@@ -32,28 +32,44 @@ GitHub Profile README
 const developer = {
     name: "Janindu Reshmika",
     location: "Sri Lanka 🇱🇰",
-    education: "Wayamba University of Sri Lanka",
-    role: "Undergraduate & Software Developer",
+    education: "B.Sc. (Joint Major) in Computing and Information Systems with Mathematics",
+    university: "Wayamba University of Sri Lanka",
+    specialization: "Mathematical Modeling and Statistics",
+    role: "Software Developer & Undergraduate",
 
     interests: [
-        "Software Development",
+        "Software Engineering",
+        "Full-Stack Development",
         "Artificial Intelligence",
         "Machine Learning",
         "Data Science"
     ],
 
     currentlyLearning: [
+        "Advanced Full-Stack Development",
         "Machine Learning",
         "Data Analytics",
-        "Full Stack Development"
+        "AI-driven Applications"
     ],
 
     askMeAbout: [
         "Java",
+        "JavaScript",
+        "TypeScript",
         "Python",
-        "React",
-        "Web Development",
+        "React.js",
+        "Next.js",
+        "Node.js",
+        "REST API Development",
+        "Database Management",
         "Data Science"
+    ],
+
+    technicalFocus: [
+        "Web Application Development",
+        "Database Integration",
+        "Workflow Automation",
+        "Statistical Analysis"
     ],
 
     funFact: "Every error is another opportunity to learn! 🚀"
