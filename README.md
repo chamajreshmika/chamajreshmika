@@ -216,20 +216,7 @@ const developer = {
 
 </div>
 
-## 🏅 Achievements & Certifications
 
-<div align="center">
-
-| 🏆 Achievement / Certification | 📅 Year | 🎯 Focus Area |
-|---|:---:|---|
-| Web Design for Beginners – University of Moratuwa E-Learning | 2023 | Web Development |
-| Python for Beginners – University of Moratuwa E-Learning | 2023 | Programming |
-| IEEE Xtreme 19.0 – Global Programming Competition | 2025 | Competitive Programming |
-| WayaXtreme 4.0 – Programming Competition | 2025 | Competitive Programming |
-| WayaXtreme 3.0 – Programming Competition | 2024 | Competitive Programming |
-| Inter-Faculty Freshers' Basketball – 2nd Runner-Up | 2024 | Sports |
-
-</div>
 
 ## 🎨 Beyond Coding
 
