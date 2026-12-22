@@ -31,48 +31,13 @@ GitHub Profile README
 ```javascript
 const developer = {
     name: "Janindu Reshmika",
-    location: "Sri Lanka 🇱🇰",
-    education: "B.Sc. (Joint Major) in Computing and Information Systems with Mathematics",
-    university: "Wayamba University of Sri Lanka",
-    specialization: "Mathematical Modeling and Statistics",
-    role: "Software Developer & Undergraduate",
-
-    interests: [
-        "Software Engineering",
-        "Full-Stack Development",
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Data Science"
-    ],
-
-    currentlyLearning: [
-        "Advanced Full-Stack Development",
-        "Machine Learning",
-        "Data Analytics",
-        "AI-driven Applications"
-    ],
-
-    askMeAbout: [
-        "Java",
-        "JavaScript",
-        "TypeScript",
-        "Python",
-        "React.js",
-        "Next.js",
-        "Node.js",
-        "REST API Development",
-        "Database Management",
-        "Data Science"
-    ],
-
-    technicalFocus: [
-        "Web Application Development",
-        "Database Integration",
-        "Workflow Automation",
-        "Statistical Analysis"
-    ],
-
-    funFact: "Every error is another opportunity to learn! 🚀"
+    location: "Matara,Sri Lanka 🇱🇰",
+    role: "Software Developer",
+    workingOn: "Developing full-stack web applications",
+    learning: ["AI & Machine Learning", "Data Science", "Advanced Full-Stack Development"],
+    askMeAbout: ["Java", "JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Python"],
+    funFact: "Every error is another opportunity to learn! 🚀",
+    coffee: "☕ Powered by coffee and clean code!"
 };
 ```
 
@@ -88,47 +53,119 @@ const developer = {
 ## 🛠️ Tech Arsenal
 
 ### 💻 Programming Languages
-
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,c" />
 </p>
 
 ### 🌐 Web Development
-
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind" />
 </p>
 
-### 🗄️ Database Technologies
-
+### 🗄️ Databases & Backend Services
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase,postgres" />
 </p>
 
 ### 🤖 AI & Data Science
-
 <p>
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,sklearn" />
 </p>
 
-### 🔧 Tools & Technologies
 
+
+### 🎨 UI/UX & Graphic Design
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,postman,linux" />
+  <img src="https://skillicons.dev/icons?i=figma,photoshop" />
 </p>
+
+### 🔧 Development Tools & Version Control
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
+</p>
+
 
 ---
 
-## 🚀 Featured Projects
+## 🎨 Featured Projects
+
+<div align="center">
 
 ### 🌟 Project Showcase
 
-> Check out my repositories to explore my latest projects and experiments.
+</div>
 
-- 💻 Software Development Projects
-- 🤖 AI & Machine Learning Applications
-- 📊 Data Science & Analytics Projects
-- 🌐 Web Development Applications
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚗 Service Station Booking & Management System
+
+**Full Stack Web Application**
+
+- 📅 Online vehicle service booking.
+- 👤 Customer and vehicle profile management.
+- 📋 Service history tracking.
+- 🧾 Automated billing and invoice generation.
+- 📦 Spare parts inventory management.
+- 📊 Admin dashboard with operational reports.
+
+**Tech Stack:** HTML5, CSS3, JavaScript, Node.js, Express.js, Firebase Firestore
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 Paper Moderation System
+
+**Academic Workflow Management Platform**
+
+- 📝 Examination paper and assignment management.
+- 👨‍🏫 Lecturer and moderator workflows.
+- 📤 Paper and marking scheme uploads.
+- ✅ Moderation checklists and feedback.
+- 🔄 Revision tracking and final approval.
+- 📊 Role-based dashboards and PDF reports.
+
+**Tech Stack:** Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Supabase Storage
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🛍️ FMLK – Fashion Redesign E-commerce Web Application
+
+**Full Stack E-commerce Platform**
+
+- 🛒 Product browsing and shopping cart.
+- 🔍 Product search functionality.
+- ❤️ Wishlist management.
+- 🔗 RESTful APIs for users, products, and orders.
+- 🔐 JWT authentication and password hashing.
+- 👨‍💼 Role-based administrator access.
+
+**Tech Stack:** HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, Mongoose
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Specification Generation & Quotation Validation AI Agent System
+
+**AI-Powered Procurement Solution**
+
+- 🧠 Developed dual AI agents for procurement tasks.
+- 📑 Automated specification generation.
+- 🔍 Automated quotation validation.
+- 📊 Supplier evaluation and recommendation.
+- ✅ Technical compliance checking.
+- 📈 Multi-criteria ranking and report generation.
+
+**Tech Stack:** Python, FastAPI, Scikit-learn, OCR, HTML, Tailwind CSS, JavaScript, Supabase
+
+</td>
+</tr>
+</table>
 
 <p>
   <a href="https://github.com/YOUR_USERNAME?tab=repositories">
