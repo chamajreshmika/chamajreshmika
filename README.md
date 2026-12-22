@@ -7,12 +7,12 @@ GitHub Profile README
 <h1 align="center">👋 Hey there, I'm Janindu Reshmika!</h1>
 
 <h3 align="center">
-  💻 Undergraduate | 🚀 Software Developer | 🤖 AI & Data Science Enthusiast
+  💻 Undergraduate | 🚀 Passionate Full Stack Developer | 🤖 AI & ML Enthusiast
 </h3>
 
 <p align="center">
   <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Passionate+Software+Developer;AI+%26+Machine+Learning+Enthusiast;Data+Science+Explorer;Always+Learning+New+Technologies!" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Passionate+Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Data+Science+Explorer;Always+Learning+New+Technologies!" />
   </a>
 </p>
 
