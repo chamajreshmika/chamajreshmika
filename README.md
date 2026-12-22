@@ -220,23 +220,33 @@ const developer = {
 
 ## 🎨 Beyond Coding
 
+
+
 ```javascript
 const myLife = {
-    hobbies: [
+    interests: [
         "📸 Photography",
-        "🎨 Graphic Designing",
-        "💻 Exploring New Technologies",
-        "🤝 Volunteering"
+        "🎨 Graphic Design",
+        "🎬 Video Editing",
+        "🚀 Exploring Emerging Technologies",
+        "🤝 Volunteering & Leadership"
     ],
 
-    mindset: "Learn, Build, Improve, Repeat 🚀"
+    creativeTools: [
+        "Adobe Photoshop",
+        "Adobe Lightroom",
+        "Adobe Premiere Pro",
+        "Figma"
+    ],
+
+    mindset: "Learn, Create, Innovate, and Grow 🚀"
 };
 
 while (true) {
     learn();
-    build();
-    innovate();
-    repeat();
+    create();
+    explore();
+    makeAnImpact();
 }
 ```
 
@@ -244,25 +254,27 @@ while (true) {
 
 ## 📞 Let's Connect!
 
-I'm always excited to connect with developers, researchers, and technology enthusiasts!
+I'm always open to connecting with developers, tech enthusiasts, and like-minded individuals to share ideas, explore opportunities, and grow together!
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  <a href="https://www.linkedin.com/in/janindu-reshmika">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  <a href="https://github.com/chamajreshmika">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
-
-<p align="center">
-  📧 Email: YOUR_EMAIL
+  <a href="https://wa.me/94718558772">
+    <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <a href="mailto:chamathuj@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blue&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=chamajreshmika&label=Profile%20Views&color=blue&style=flat" />
 </p>
 
 <h3 align="center">
@@ -270,5 +282,5 @@ I'm always excited to connect with developers, researchers, and technology enthu
 </h3>
 
 <p align="center">
-  <i>"Great things are built one line of code at a time."</i>
+  <i>"Turning ideas into reality, one line of code at a time."</i>
 </p>
