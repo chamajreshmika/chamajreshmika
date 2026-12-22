@@ -173,49 +173,63 @@ const developer = {
   </a>
 </p>
 
----
 
-## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
-## 🏆 GitHub Achievements
+## 🏅 Achievements & Certifications
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
+<div align="center">
 
----
+| 🏆 Achievement / Certification | 📅 Year | 🎯 Category |
+|---|:---:|---|
+| Python for Beginners – University of Moratuwa E-Learning | 2023 | Programming |
+| Web Design for Beginners – University of Moratuwa E-Learning | 2023 | Web Development |
+| IEEE Xtreme 19.0 – Participated with Excellent Performance | 2025 | Competitive Programming |
+| WayaXtreme 4.0 – Participated with Excellent Performance | 2025 | Competitive Programming |
+| WayaXtreme 3.0 – Participated with Excellent Performance | 2024 | Competitive Programming |
+| Inter-Faculty Freshers' Basketball – 2nd Runner-Up | 2024 | Sports |
 
-## 🌟 Leadership & Activities
-
-- IEEE Student Branch Chair – Wayamba University of Sri Lanka.
-- IAS University Ambassador – IEEE Industry Applications Society.
-- Junior Editor – ACISS.
-- Editor – Zest Society.
-- Editor & Photographer – WAYASCOPE.
-- TechX Sri Lanka Organizing Committee – Program Team.
-- Project Chair – SLI Career Compass 2025.
+</div>
 
 ---
 
-## 🎓 Achievements & Certifications
+## 🌟 Leadership & Volunteering
 
-- Python for Beginners – University of Moratuwa Open Learning.
-- Web Design for Beginners – University of Moratuwa Open Learning.
-- IEEE & University-level technical and leadership activities.
-- Participation in various technology and innovation initiatives.
+<div align="center">
 
----
+| 🎖️ Position | 🏢 Organization / Event |
+|---|---|
+| Chairperson | IEEE Student Branch, Wayamba University of Sri Lanka |
+| Coordinator – Technical Activities | IEEE Sri Lanka Section, Student Activity Committee |
+| Public Visibility Team Member | TechFest Sri Lanka 2026 |
+| Editor | ACISS Society, Wayamba University of Sri Lanka |
+| Ambassador | IEEE Industry Applications Society, Sri Lanka Chapter |
+| Project Chair | SLI Career Compass – North Western Province Session 2025 |
+| Public Visibility Team Lead | SDG Sprints 2025 – IEEE Sri Lanka Section SIGHT |
+| Coordination Team Lead | WayaXtreme 4.0 – IEEE Student Branch, WUSL |
+| Program Team Member | TechX Sri Lanka 2025 – IEEE Computer Society Students and Young Professionals |
+| Photographer & Graphic Designer | WAYOSCOPE, Wayamba University of Sri Lanka |
+| Editing & Media Team Member | ASBIRES 2025 |
+
+</div>
+
+## 🏅 Achievements & Certifications
+
+<div align="center">
+
+| 🏆 Achievement / Certification | 📅 Year | 🎯 Focus Area |
+|---|:---:|---|
+| Web Design for Beginners – University of Moratuwa E-Learning | 2023 | Web Development |
+| Python for Beginners – University of Moratuwa E-Learning | 2023 | Programming |
+| IEEE Xtreme 19.0 – Global Programming Competition | 2025 | Competitive Programming |
+| WayaXtreme 4.0 – Programming Competition | 2025 | Competitive Programming |
+| WayaXtreme 3.0 – Programming Competition | 2024 | Competitive Programming |
+| Inter-Faculty Freshers' Basketball – 2nd Runner-Up | 2024 | Sports |
+
+</div>
 
 ## 🎨 Beyond Coding
 
